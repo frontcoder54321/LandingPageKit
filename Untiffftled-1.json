@@ -1,0 +1,27 @@
+Trajectory ID: 17813fbb-e9e1-41f1-affb-57fdc95b6c60
+Error: HTTP 503 Service Unavailable
+Sherlog: 
+TraceID: 0x8cb3e792f046be5a
+Headers: {"Alt-Svc":["h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"],"Content-Length":["525"],"Content-Type":["text/event-stream"],"Date":["Fri, 24 Apr 2026 11:23:46 GMT"],"Server":["ESF"],"Server-Timing":["gfet4t7; dur=434"],"Vary":["Origin","X-Origin","Referer"],"X-Cloudaicompanion-Trace-Id":["8cb3e792f046be5a"],"X-Content-Type-Options":["nosniff"],"X-Frame-Options":["SAMEORIGIN"],"X-Xss-Protection":["0"]}
+
+{
+  "error": {
+    "code": 503,
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "domain": "cloudcode-pa.googleapis.com",
+        "metadata": {
+          "model": "gemini-3.1-pro-high"
+        },
+        "reason": "MODEL_CAPACITY_EXHAUSTED"
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "13s"
+      }
+    ],
+    "message": "No capacity available for model gemini-3.1-pro-high on the server",
+    "status": "UNAVAILABLE"
+  }
+}
